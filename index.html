@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>হাফেজ খলিলুর রহমান — Hafez Khalilur Rahman</title>
+<meta name="description" content="হাফেজ খলিলুর রহমান — ইমাম ও খতিব, মাথাপাড়া মসজিদে আব্দুল্লাহ, ভাঙ্গা, ফরিদপুর। Muslim Path, Hafezi Quran ও Amar PDF অ্যাপের নির্মাতা।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04120d; --bg2:#07231a; --emerald:#0b3d2c; --emerald2:#0e5a40;
+  --gold:#d4af5a; --gold2:#f0d48a; --cream:#f5efdd; --muted:#b9c9bf;
+  --glass:rgba(255,255,255,.055); --glass-b:rgba(212,175,90,.28);
+  --radius:20px; --shadow:0 24px 60px rgba(0,0,0,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Hind Siliguri',sans-serif;color:var(--cream);background:var(--bg);
+  line-height:1.75;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(900px 520px at 85% -10%,rgba(14,90,64,.55),transparent 60%),
+    radial-gradient(800px 500px at -10% 30%,rgba(212,175,90,.13),transparent 60%),
+    radial-gradient(700px 600px at 50% 115%,rgba(11,61,44,.6),transparent 65%),
+    linear-gradient(165deg,var(--bg) 0%,var(--bg2) 55%,#03100b 100%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;opacity:.05;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 4 L44 28 L68 36 L44 44 L36 68 L28 44 L4 36 L28 28 Z' fill='none' stroke='%23d4af5a' stroke-width='1'/%3E%3Ccircle cx='36' cy='36' r='7' fill='none' stroke='%23d4af5a'/%3E%3C/svg%3E");
+}
+::selection{background:var(--gold);color:#1a1206}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1140px,92%);margin:0 auto}
+
+/* ---------- Nav ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  background:rgba(4,18,13,.72);border-bottom:1px solid rgba(212,175,90,.18);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Noto Serif Bengali',serif;font-weight:700;font-size:1.05rem;white-space:nowrap}
+.brand .mark{
+  width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+  border:1.5px solid var(--gold);color:var(--gold2);font-size:1.05rem;
+  background:radial-gradient(circle at 35% 30%,rgba(212,175,90,.35),rgba(11,61,44,.9));
+}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{padding:7px 13px;border-radius:999px;font-size:.95rem;color:var(--muted);transition:.25s}
+.nav-links a:hover{color:var(--gold2);background:rgba(212,175,90,.12)}
+@media(max-width:640px){.nav-links a{padding:6px 9px;font-size:.88rem}.brand{font-size:.95rem}}
+
+/* ---------- Hero ---------- */
+.hero{padding:150px 0 84px;text-align:center;position:relative}
+.hero .bismillah{font-family:'Noto Serif Bengali',serif;color:var(--gold2);font-size:1.05rem;letter-spacing:.04em;margin-bottom:26px}
+.photo-frame{
+  width:min(300px,72vw);margin:0 auto 34px;position:relative;
+}
+.photo-frame img{
+  width:100%;height:auto;border:3px solid var(--gold);border-radius:26px;
+  box-shadow:var(--shadow),0 0 0 10px rgba(212,175,90,.07),0 0 70px rgba(212,175,90,.22);
+}
+.hero h1{
+  font-family:'Noto Serif Bengali',serif;font-weight:800;line-height:1.25;
+  font-size:clamp(1.9rem,6.2vw,3.6rem);white-space:nowrap;
+  background:linear-gradient(92deg,#fff8e6 10%,var(--gold2) 45%,var(--gold) 70%,#fff3d0 95%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+}
+.hero .en{font-family:'Marcellus',serif;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);font-size:clamp(.72rem,2.4vw,.95rem);margin-top:10px}
+.divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:28px auto 24px;max-width:420px}
+.divider::before,.divider::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.divider span{color:var(--gold);font-size:1.1rem}
+.hero .title{font-size:clamp(1.08rem,3.4vw,1.4rem);font-weight:600;color:#eef6ee}
+.hero .place{color:var(--muted);margin-top:4px}
+.hero .intro{max-width:680px;margin:22px auto 0;color:#d8e4da;font-size:1.05rem}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;padding:13px 28px;border-radius:999px;
+  font-weight:600;font-size:1rem;transition:.25s;border:1.5px solid var(--gold);
+}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a05;box-shadow:0 12px 32px rgba(212,175,90,.3)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(212,175,90,.42)}
+.btn-ghost{color:var(--gold2);background:rgba(212,175,90,.06)}
+.btn-ghost:hover{background:rgba(212,175,90,.16);transform:translateY(-3px)}
+.facts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:46px}
+.fact{
+  background:var(--glass);border:1px solid var(--glass-b);border-radius:16px;
+  padding:14px 24px;backdrop-filter:blur(10px);min-width:170px;
+}
+.fact b{display:block;font-family:'Noto Serif Bengali',serif;color:var(--gold2);font-size:1.12rem}
+.fact small{color:var(--muted);font-size:.9rem}
+
+/* ---------- Sections ---------- */
+section{padding:74px 0 10px}
+.sec-head{text-align:center;margin-bottom:44px}
+.sec-head .kicker{color:var(--gold);letter-spacing:.3em;font-size:.8rem;text-transform:uppercase;font-family:'Marcellus',serif}
+.sec-head h2{font-family:'Noto Serif Bengali',serif;font-size:clamp(1.7rem,5vw,2.5rem);font-weight:800;margin-top:8px}
+.sec-head p{color:var(--muted);max-width:600px;margin:10px auto 0}
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--glass);border:1px solid var(--glass-b);border-radius:var(--radius);
+  padding:32px 28px;backdrop-filter:blur(12px);transition:.3s;position:relative;overflow:hidden;
+}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.75}
+.card:hover{transform:translateY(-6px);border-color:rgba(212,175,90,.55);box-shadow:var(--shadow)}
+.app-logo{width:84px;height:84px;border-radius:22px;object-fit:cover;border:1.5px solid rgba(212,175,90,.45);margin-bottom:18px;background:#fff}
+.card h3{font-family:'Noto Serif Bengali',serif;font-size:1.45rem;font-weight:700}
+.card .tag{color:var(--gold2);font-size:.92rem;font-weight:600;margin:2px 0 10px}
+.card p{color:#cfddd2;font-size:.99rem}
+.card .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.dl{
+  display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:600;
+  background:linear-gradient(135deg,var(--emerald2),var(--emerald));border:1px solid rgba(212,175,90,.5);
+  color:#fff;transition:.25s;font-size:.97rem;
+}
+.dl:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(14,90,64,.5)}
+.dl.web{background:transparent;color:var(--gold2)}
+.dl.web:hover{background:rgba(212,175,90,.14);box-shadow:none}
+
+/* link lists */
+.link-card{display:flex;align-items:center;gap:18px;padding:24px 26px}
+.link-card .ico{
+  width:54px;height:54px;flex:none;border-radius:16px;display:grid;place-items:center;font-size:1.5rem;
+  background:radial-gradient(circle at 35% 30%,rgba(212,175,90,.4),rgba(11,61,44,.95));
+  border:1px solid var(--glass-b);color:var(--gold2);
+}
+.link-card h3{font-size:1.18rem}
+.link-card .url{color:var(--muted);font-size:.92rem;word-break:break-all}
+.link-card .arrow{margin-left:auto;color:var(--gold);font-size:1.3rem;transition:.25s;flex:none}
+.link-card:hover .arrow{transform:translateX(5px)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.contact-card h3{font-size:1.25rem;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.contact-card h3 .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.mail-list{list-style:none}
+.mail-list li{border-bottom:1px dashed rgba(212,175,90,.18)}
+.mail-list li:last-child{border-bottom:none}
+.mail-list a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 2px;color:#e6efe7;transition:.2s;word-break:break-all}
+.mail-list a:hover{color:var(--gold2);padding-left:8px}
+.mail-list a span{color:var(--gold);flex:none}
+.big-contact{display:flex;flex-direction:column;gap:14px}
+.big-contact a{
+  display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(212,175,90,.22);transition:.25s;
+}
+.big-contact a:hover{border-color:rgba(212,175,90,.6);transform:translateY(-3px)}
+.big-contact .ico{width:48px;height:48px;flex:none;border-radius:14px;display:grid;place-items:center;font-size:1.35rem;background:radial-gradient(circle at 35% 30%,rgba(212,175,90,.4),rgba(11,61,44,.95));border:1px solid var(--glass-b)}
+.big-contact b{display:block;font-size:1.05rem}
+.big-contact small{color:var(--muted)}
+
+footer{margin-top:90px;border-top:1px solid rgba(212,175,90,.2);padding:44px 0 38px;text-align:center;background:rgba(0,0,0,.25)}
+footer .fname{font-family:'Noto Serif Bengali',serif;font-size:1.3rem;font-weight:700;color:var(--gold2)}
+footer p{color:var(--muted);font-size:.94rem;margin-top:6px}
+footer .domain{font-family:'Marcellus',serif;letter-spacing:.22em;color:var(--gold);font-size:.85rem;margin-top:14px;text-transform:uppercase}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:520px){
+  .hero{padding:126px 0 60px}
+  .card{padding:26px 22px}
+  .fact{min-width:140px;padding:12px 16px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="mark">✦</span>হাফেজ খলিলুর রহমান</a>
+    <div class="nav-links">
+      <a href="#apps">অ্যাপসমূহ</a>
+      <a href="#websites">ওয়েবসাইট</a>
+      <a href="#facebook">ফেসবুক</a>
+      <a href="#contact">যোগাযোগ</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <div class="photo-frame">
+      <img src="photo.jpg" alt="হাফেজ খলিলুর রহমান">
+    </div>
+    <h1>হাফেজ খলিলুর রহমান</h1>
+    <p class="en">Hafez Khalilur Rahman</p>
+    <div class="divider"><span>✦</span></div>
+    <p class="title">ইমাম ও খতিব, মাথাপাড়া মসজিদে আব্দুল্লাহ</p>
+    <p class="place">ভাঙ্গা, ফরিদপুর</p>
+    <p class="intro">আসসালামু আলাইকুম। আমি হাফেজ খলিলুর রহমান — মসজিদের ইমাম ও খতিব হিসেবে দায়িত্ব পালনের পাশাপাশি ইসলামিক অ্যাপ ও ওয়েবসাইট তৈরি করে মানুষের কাছে দ্বীনের খেদমত পৌঁছে দেওয়ার চেষ্টা করি। আমার তৈরি অ্যাপ, ওয়েবসাইট ও যোগাযোগের সব ঠিকানা এই পেজেই পাবেন, ইনশাআল্লাহ।</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#apps">⬇ আমার অ্যাপসমূহ</a>
+      <a class="btn btn-ghost" href="#contact">✉ যোগাযোগ করুন</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>জন্ম সাল</b><small>২০০২</small></div>
+      <div class="fact"><b>নিজ গ্রাম</b><small>লাহুড়িয়া, লোহাগাড়া, নড়াইল</small></div>
+      <div class="fact"><b>বর্তমান ঠিকানা</b><small>মাথাপাড়া, ভাঙ্গা, ফরিদপুর</small></div>
+    </div>
+  </div>
+</header>
+
+<section id="apps">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">My Applications</p>
+      <h2>আমার অ্যাপসমূহ</h2>
+      <p>আমার তৈরি তিনটি অ্যাপ — সরাসরি ডাউনলোড করে ইনস্টল করুন।</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card reveal">
+        <img class="app-logo" src="muslim-path-logo.png" alt="Muslim Path লোগো">
+        <h3>Muslim Path</h3>
+        <p class="tag">সম্পূর্ণ ইসলামিক জীবনযাপনের অ্যাপ</p>
+        <p>নামাজের সময়, কোরআন, হাদিস, দোয়া, বয়ান, কিতাবসহ একজন মুসলিমের দৈনন্দিন জীবনের সব প্রয়োজন এক অ্যাপেই।</p>
+        <div class="actions">
+          <a class="dl" href="https://github.com/Kholil-143/Muslim-Path/releases/latest/download/Muslim-Path.apk">⬇ অ্যাপ ডাউনলোড</a>
+          <a class="dl web" href="https://muslim-path-website.vercel.app" target="_blank" rel="noopener">🌐 ওয়েব সংস্করণ</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img class="app-logo" src="hafezi-quran-logo.png" alt="Hafezi Quran লোগো">
+        <h3>Hafezi Quran</h3>
+        <p class="tag">হাফেজি কোরআন শরীফ</p>
+        <p>তাহফিজুল কোরআন ছাপার হুবহু ৬১০ পৃষ্ঠা সম্পূর্ণ অফলাইনে — ইন্টারনেট ছাড়াই যেকোনো সময় তিলাওয়াত ও হিফজের জন্য।</p>
+        <div class="actions">
+          <a class="dl" href="https://github.com/Kholil-143/Hafezi-Quran/releases/latest/download/Hafezi-Quran.apk">⬇ অ্যাপ ডাউনলোড</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img class="app-logo" src="amar-pdf-logo.png" alt="Amar PDF লোগো">
+        <h3>Amar PDF</h3>
+        <p class="tag">সব PDF টুল এক অ্যাপে</p>
+        <p>PDF তৈরি, এডিট, মার্জ, স্প্লিটসহ ২৭টি অফলাইন টুল — ইন্টারনেট ছাড়াই সব কাজ।</p>
+        <div class="actions">
+          <a class="dl" href="https://github.com/Kholil-143/Amar-PDF/releases/latest/download/Amar-PDF.apk">⬇ অ্যাপ ডাউনলোড</a>
+          <a class="dl web" href="https://amar-pdf.netlify.app/" target="_blank" rel="noopener">🌐 ওয়েব সংস্করণ</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="websites">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">My Websites</p>
+      <h2>আমার ওয়েবসাইটসমূহ</h2>
+      <p>আমার ব্যক্তিগত ওয়েবসাইট ও সংবাদ ব্লগের ঠিকানা।</p>
+    </div>
+    <div class="grid grid-2">
+      <a class="card link-card reveal" href="https://khobor24tv.blogspot.com" target="_blank" rel="noopener">
+        <span class="ico">📰</span>
+        <span><h3>খবর ২৪</h3><span class="url">khobor24tv.blogspot.com</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://khalilur.cc.cd" target="_blank" rel="noopener">
+        <span class="ico">🌐</span>
+        <span><h3>ব্যক্তিগত ওয়েবসাইট</h3><span class="url">khalilur.cc.cd</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://khalilur.us.ci" target="_blank" rel="noopener">
+        <span class="ico">🌐</span>
+        <span><h3>ব্যক্তিগত ওয়েবসাইট</h3><span class="url">khalilur.us.ci</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://khalilur.qd.je/" target="_blank" rel="noopener">
+        <span class="ico">🌐</span>
+        <span><h3>ব্যক্তিগত ওয়েবসাইট</h3><span class="url">khalilur.qd.je</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://khalilur.vercel.app" target="_blank" rel="noopener">
+        <span class="ico">🌐</span>
+        <span><h3>ব্যক্তিগত ওয়েবসাইট</h3><span class="url">khalilur.vercel.app</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://muslim-path-website.vercel.app" target="_blank" rel="noopener">
+        <span class="ico">📱</span>
+        <span><h3>Muslim Path ওয়েব সংস্করণ</h3><span class="url">muslim-path-website.vercel.app</span></span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="facebook">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Facebook</p>
+      <h2>ফেসবুক পেজসমূহ</h2>
+      <p>প্রতিদিনের ইসলামিক পোস্ট ও খবরের জন্য পেজগুলো ফলো করুন।</p>
+    </div>
+    <div class="grid grid-2">
+      <a class="card link-card reveal" href="https://www.facebook.com/Alhamdulillah421" target="_blank" rel="noopener">
+        <span class="ico">f</span>
+        <span><h3>Alhamdulillah 2.0</h3><span class="url">facebook.com/Alhamdulillah421</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://www.facebook.com/muslimpathapp" target="_blank" rel="noopener">
+        <span class="ico">f</span>
+        <span><h3>Muslim Path - মুসলিম পথ</h3><span class="url">facebook.com/muslimpathapp</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://www.facebook.com/khobor24tv" target="_blank" rel="noopener">
+        <span class="ico">f</span>
+        <span><h3>খবর ২৪</h3><span class="url">facebook.com/khobor24tv</span></span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="card link-card reveal" href="https://www.facebook.com/khalil.islam143" target="_blank" rel="noopener">
+        <span class="ico">f</span>
+        <span><h3>ব্যক্তিগত প্রোফাইল</h3><span class="url">facebook.com/khalil.islam143</span></span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Contact</p>
+      <h2>যোগাযোগ</h2>
+      <p>যেকোনো প্রয়োজনে ইমেইল, ফোন, WhatsApp বা Telegram-এ যোগাযোগ করুন।</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card contact-card reveal">
+        <h3><span class="dot"></span>ইমেইল ঠিকানা</h3>
+        <ul class="mail-list">
+          <li><a href="mailto:contact@khalilur.pc.ci">contact@khalilur.pc.ci <span>✉</span></a></li>
+          <li><a href="mailto:contact@khalilur.cc.cd">contact@khalilur.cc.cd <span>✉</span></a></li>
+          <li><a href="mailto:support@khalilur.cc.cd">support@khalilur.cc.cd <span>✉</span></a></li>
+          <li><a href="mailto:info@khalilur.cc.cd">info@khalilur.cc.cd <span>✉</span></a></li>
+          <li><a href="mailto:admin@khalilur.cc.cd">admin@khalilur.cc.cd <span>✉</span></a></li>
+          <li><a href="mailto:mail@khalilur.cc.cd">mail@khalilur.cc.cd <span>✉</span></a></li>
+          <li><a href="mailto:contact@khalilur.us.ci">contact@khalilur.us.ci <span>✉</span></a></li>
+        </ul>
+      </div>
+      <div class="card contact-card reveal">
+        <h3><span class="dot"></span>ফোন ও মেসেজ</h3>
+        <div class="big-contact">
+          <a href="tel:+8801910664497">
+            <span class="ico">📞</span>
+            <span><b>+880 1910-664497</b><small>ফোন / WhatsApp</small></span>
+          </a>
+          <a href="https://wa.me/8801910664497" target="_blank" rel="noopener">
+            <span class="ico">💬</span>
+            <span><b>WhatsApp-এ মেসেজ করুন</b><small>+880 1910-664497</small></span>
+          </a>
+          <a href="https://t.me/Kholil1430" target="_blank" rel="noopener">
+            <span class="ico">✈</span>
+            <span><b>Telegram</b><small>@Kholil1430</small></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">হাফেজ খলিলুর রহমান</p>
+    <p>ইমাম ও খতিব, মাথাপাড়া মসজিদে আব্দুল্লাহ, ভাঙ্গা, ফরিদপুর</p>
+    <p>© <span id="year">2026</span> হাফেজ খলিলুর রহমান — সর্বস্বত্ব সংরক্ষিত</p>
+    <p class="domain">khalilur.de5.net</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
